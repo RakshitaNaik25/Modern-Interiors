@@ -30,6 +30,7 @@ model Product {
   images          ProductImage[]
   createdAt       DateTime       @default(now())
   orderItems      OrderItem[]
+  reviews         Review[]
 
   @@map("products")
 }
@@ -57,6 +58,8 @@ model Order {
   razorpayOrderId   String?
   razorpayPaymentId String?
   createdAt         DateTime    @default(now())
+  userOrder         UserOrder?
+  reviews           Review[]
 
   @@map("orders")
 }
@@ -87,6 +90,8 @@ model User {
   postalCode String?
   country   String?
   createdAt DateTime @default(now())
+  userOrders UserOrder[]
+  reviews   Review[]
 
   @@map("users")
 }
@@ -101,4 +106,42 @@ model Inquiry {
   createdAt   DateTime @default(now())
 
   @@map("inquiries")
+}
+
+model UserOrder {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  orderId   Int      @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@map("user_orders")
+}
+
+model Review {
+  id            Int      @id @default(autoincrement())
+  productId     Int
+  product       Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  orderId       Int?
+  order         Order?   @relation(fields: [orderId], references: [id], onDelete: SetNull)
+  userId        Int?
+  user          User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  customerName  String?
+  customerPhone String?
+  rating        Int
+  comment       String?
+  createdAt     DateTime @default(now())
+
+  @@map("reviews")
+}
+
+model PasswordResetOtp {
+  id        Int      @id @default(autoincrement())
+  email     String
+  otp       String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@map("password_reset_otps")
 }

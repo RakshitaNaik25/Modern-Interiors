@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Minus, ChevronDown, ChevronUp, MessageCircle, Send, CheckCircle } from 'lucide-react';
+import { Plus, Minus, ChevronDown, ChevronUp, MessageCircle, Send, CheckCircle, Star } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { submitInquiry } from '@/app/actions';
 import styles from './page.module.css';
@@ -62,7 +62,7 @@ export default function ProductClient({ product }: { product: any }) {
   };
 
   const whatsappMessage = `Hi, I'm interested in customizing the ${product.name}. Can we discuss the options? Product: ${typeof window !== 'undefined' ? window.location.href : ''}`;
-  const whatsappUrl = `https://wa.me/919900000000?text=${encodeURIComponent(whatsappMessage)}`;
+  const whatsappUrl = `https://wa.me/919019843559?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (
     <div className={styles.productPage}>
@@ -106,6 +106,22 @@ export default function ProductClient({ product }: { product: any }) {
             
             <h1 className={styles.title}>{product.name}</h1>
             <div className={styles.price}>₹{product.price.toLocaleString('en-IN')}</div>
+
+            <div className={styles.ratingRow} style={{ marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              <div style={{ display: 'flex' }}>
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <Star
+                    key={i}
+                    size={16}
+                    fill={i < Math.floor(product.averageRating || 5) ? '#C8A97E' : 'none'}
+                    stroke={i < Math.floor(product.averageRating || 5) ? '#C8A97E' : '#ccc'}
+                  />
+                ))}
+              </div>
+              <span style={{ fontSize: '0.9rem', color: '#666' }}>
+                ({product.reviews?.length || 0} customer reviews)
+              </span>
+            </div>
             
             <div className={styles.description}>
               {product.description}
@@ -187,9 +203,14 @@ export default function ProductClient({ product }: { product: any }) {
                       </p>
                       
                       <div className={styles.customOptions}>
-                        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className={styles.whatsappBtn}>
-                          <MessageCircle size={18} /> CHAT ON WHATSAPP
-                        </a>
+                        <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+                          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className={styles.whatsappBtn}>
+                            <MessageCircle size={18} /> CHAT ON WHATSAPP
+                          </a>
+                          <a href="tel:+919019843559" className={styles.buyNowBtn} style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}>
+                            CALL NOW
+                          </a>
+                        </div>
                         
                         <div className={styles.divider}>
                           <span>OR SEND AN INQUIRY</span>
@@ -223,6 +244,47 @@ export default function ProductClient({ product }: { product: any }) {
                           )}
                         </form>
                       </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+              <div className={styles.accordionItem}>
+                <button className={styles.accordionHeader} onClick={() => toggleAccordion('reviews')}>
+                  <span>Customer Reviews</span>
+                  {openAccordion === 'reviews' ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
+                </button>
+                <AnimatePresence>
+                  {openAccordion === 'reviews' && (
+                    <motion.div 
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: 'auto', opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      className={styles.accordionContent}
+                    >
+                      {(!product.reviews || product.reviews.length === 0) ? (
+                        <p>No customer reviews yet.</p>
+                      ) : (
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+                          {product.reviews.map((rev: any, index: number) => (
+                            <div key={index} style={{ borderBottom: '1px solid #eaeaea', paddingBottom: '1rem' }}>
+                              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
+                                <div style={{ display: 'flex' }}>
+                                  {Array.from({ length: 5 }).map((_, i) => (
+                                    <Star
+                                      key={i}
+                                      size={14}
+                                      fill={i < rev.rating ? '#C8A97E' : 'none'}
+                                      stroke={i < rev.rating ? '#C8A97E' : '#ccc'}
+                                    />
+                                  ))}
+                                </div>
+                                <span style={{ fontWeight: '600', fontSize: '0.9rem' }}>{rev.customerName || 'Verified Customer'}</span>
+                              </div>
+                              {rev.comment && <p style={{ fontSize: '0.9rem', color: '#555' }}>{rev.comment}</p>}
+                            </div>
+                          ))}
+                        </div>
+                      )}
                     </motion.div>
                   )}
                 </AnimatePresence>

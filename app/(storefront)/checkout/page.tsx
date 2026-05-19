@@ -62,12 +62,9 @@ export default function CheckoutPage() {
         <div className="container">
           <div className={styles.successMessage}>
             <CheckCircle2 size={64} color="#C8A97E" style={{ marginBottom: '2rem' }} />
-            <h1 className={styles.successTitle}>Payment is done!</h1>
+            <h1 className={styles.successTitle}>Order Request Sent!</h1>
             <p style={{ fontSize: '1.2rem', color: 'var(--color-gray-600)', marginBottom: '2rem' }}>
-              Your order is confirmed and is being shipped to the given address.
-            </p>
-            <p style={{ fontSize: '1rem', color: 'var(--color-gray-500)', marginBottom: '3rem' }}>
-              We are verifying the payment. Our team will contact you shortly with the shipping details.
+              Your order request has been sent. It will be verified and confirmed by the end of the day.
             </p>
             <Link href="/" className={styles.payBtn} style={{ display: 'inline-block', width: 'auto', padding: '1rem 3rem' }}>
               RETURN TO HOME

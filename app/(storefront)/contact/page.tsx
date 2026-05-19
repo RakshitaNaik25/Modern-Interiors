@@ -11,7 +11,7 @@ export default function Contact() {
     const email = formData.get('userEmail');
     const message = formData.get('userMessage');
     
-    const whatsappNumber = "919342462983"; // Ravi's Number
+    const whatsappNumber = "919019843559"; // Admin Number
     
     const text = `*New Inquiry via Website*\n\n` +
                  `*Name:* ${name}\n` +
@@ -38,11 +38,11 @@ export default function Contact() {
             <div className={styles.infoList}>
               <div className={styles.infoItem}>
                 <MapPin className={styles.icon} />
-                <p>Hubballi, Karnataka, India</p>
+                <p>Gokul Rd, near Ganesh Temple, Ravi Nagar, Basaveshwar Nagar, Hubli, Karnataka 580030</p>
               </div>
               <div className={styles.infoItem}>
                 <Phone className={styles.icon} />
-                <p>+91 9342462983</p>
+                <p>+91 9019843559</p>
               </div>
               <div className={styles.infoItem}>
                 <Mail className={styles.icon} />
@@ -66,6 +66,17 @@ export default function Contact() {
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
               ></iframe>
+              <div style={{ marginTop: '1rem' }}>
+                <a 
+                  href="https://maps.app.goo.gl/1vm1wB1AQUBs9VwJA" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className={styles.submitBtn}
+                  style={{ display: 'inline-block', textDecoration: 'none', textAlign: 'center' }}
+                >
+                  Get Directions
+                </a>
+              </div>
             </div>
           </motion.div>
 

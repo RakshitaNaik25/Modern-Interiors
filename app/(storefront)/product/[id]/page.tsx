@@ -16,8 +16,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     ...product,
     id: String(product.id),
     category: product.category.name,
-    image: product.images.find(img => img.isPrimary)?.imageUrl || product.images[0]?.imageUrl || '',
-    allImages: product.images.map(img => img.imageUrl)
+    image: product.images.find((img: any) => img.isPrimary)?.imageUrl || product.images[0]?.imageUrl || '',
+    allImages: product.images.map((img: any) => img.imageUrl),
+    reviews: product.reviews || [],
+    averageRating: product.reviews && product.reviews.length > 0 
+      ? product.reviews.reduce((acc: number, r: any) => acc + r.rating, 0) / product.reviews.length 
+      : product.rating || 5
   };
 
   return (

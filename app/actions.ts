@@ -89,6 +89,7 @@ export async function getProductById(id: number) {
       include: {
         category: true,
         images: { orderBy: { id: 'asc' } },
+        reviews: { orderBy: { createdAt: 'desc' } },
       },
     });
   } catch (error) {
@@ -157,6 +158,23 @@ export async function getOrders() {
     });
   } catch {
     return [];
+  }
+}
+
+export async function updateOrderStatus(formData: FormData) {
+  const orderId = parseInt(formData.get('orderId') as string);
+  const status = formData.get('status') as string;
+
+  if (isNaN(orderId) || !status) return;
+
+  try {
+    await prisma.order.update({
+      where: { id: orderId },
+      data: { status }
+    });
+    revalidatePath('/admin/orders');
+  } catch (error) {
+    console.error('Failed to update order status', error);
   }
 }
 
@@ -262,5 +280,104 @@ export async function getInquiries() {
     });
   } catch {
     return [];
+  }
+}
+
+export async function submitReview(formData: FormData) {
+  const orderId = parseInt(formData.get('orderId') as string);
+  const customerName = formData.get('customerName') as string;
+  const customerPhone = formData.get('customerPhone') as string;
+  const reviewsStr = formData.get('reviews') as string;
+
+  if (isNaN(orderId) || !reviewsStr) return { error: 'Missing required fields.' };
+
+  try {
+    const reviews = JSON.parse(reviewsStr);
+    
+    // Create all reviews
+    await Promise.all(reviews.map((rev: any) => 
+      prisma.review.create({
+        data: {
+          rating: rev.rating,
+          comment: rev.comment,
+          customerName,
+          productId: rev.productId,
+          orderId
+        }
+      })
+    ));
+
+    return { success: true };
+  } catch (error) {
+    console.error('submitReview error:', error);
+    return { error: 'Failed to submit review.' };
+  }
+}
+
+export async function sendOtp(formData: FormData) {
+  const email = formData.get('email') as string;
+  if (!email) return { error: 'Email is required' };
+
+  try {
+    const user = await prisma.user.findUnique({ where: { email } });
+    if (!user) return { error: 'No account found with this email' };
+
+    // Generate 6-digit OTP
+    const otp = Math.floor(100000 + Math.random() * 900000).toString();
+    const expiresAt = new Date(Date.now() + 10 * 60 * 1000); // 10 minutes
+
+    // Delete any existing OTPs for this email to simulate upsert
+    await prisma.passwordResetOtp.deleteMany({ where: { email } });
+
+    // Store in DB
+    await prisma.passwordResetOtp.create({
+      data: { email, otp, expiresAt }
+    });
+
+    // Simulate sending email by logging to console
+    console.log(`\n\n=== DEMO OTP ===\nEmail: ${email}\nOTP: ${otp}\n================\n\n`);
+
+    return { success: true };
+  } catch (error) {
+    console.error(error);
+    return { error: 'Failed to send OTP' };
+  }
+}
+
+import bcrypt from 'bcryptjs';
+
+export async function resetPassword(formData: FormData) {
+  const email = formData.get('email') as string;
+  const otp = formData.get('otp') as string;
+  const newPassword = formData.get('newPassword') as string;
+
+  if (!email || !otp || !newPassword) return { error: 'All fields are required' };
+
+  try {
+    const record = await prisma.passwordResetOtp.findFirst({ 
+      where: { email },
+      orderBy: { createdAt: 'desc' }
+    });
+    
+    if (!record) return { error: 'Invalid or expired OTP' };
+    
+    if (record.otp !== otp || record.expiresAt < new Date()) {
+      return { error: 'Invalid or expired OTP' };
+    }
+
+    // Update password
+    const hashedPassword = await bcrypt.hash(newPassword, 10);
+    await prisma.user.update({
+      where: { email },
+      data: { password: hashedPassword }
+    });
+
+    // Delete OTP record
+    await prisma.passwordResetOtp.deleteMany({ where: { email } });
+
+    return { success: true };
+  } catch (error) {
+    console.error(error);
+    return { error: 'Failed to reset password' };
   }
 }

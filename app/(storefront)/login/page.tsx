@@ -39,10 +39,16 @@ export default function LoginPage() {
             <label style={{ display: 'block', fontSize: '0.8rem', textTransform: 'uppercase', marginBottom: '0.5rem', color: 'var(--color-primary)' }}>Password</label>
             <input type="password" required onChange={e => setPassword(e.target.value)} style={{ width: '100%', padding: '1rem', border: '1px solid var(--border)' }} />
           </div>
-          <button type="submit" style={{ backgroundColor: 'var(--color-primary)', color: 'white', padding: '1rem', textTransform: 'uppercase', letterSpacing: '0.1em', marginTop: '1rem' }}>
+          <button type="submit" style={{ backgroundColor: 'var(--color-primary)', color: 'white', padding: '1rem', textTransform: 'uppercase', letterSpacing: '0.1em', marginTop: '1rem', border: 'none', cursor: 'pointer' }}>
             Sign In
           </button>
         </form>
+        <div style={{ marginTop: '2rem', textAlign: 'center', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          <a href="/forgot-password" style={{ fontSize: '0.8rem', color: 'var(--color-gray-600)', textDecoration: 'underline' }}>Forgot Password?</a>
+          <div style={{ fontSize: '0.9rem', color: 'var(--color-gray-600)' }}>
+            Don't have an account? <a href="/register" style={{ color: 'var(--color-primary)', fontWeight: 500, textDecoration: 'underline' }}>Register</a>
+          </div>
+        </div>
       </div>
     </div>
   );

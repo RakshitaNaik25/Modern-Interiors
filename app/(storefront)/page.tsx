@@ -111,7 +111,7 @@ export default function HomePage() {
 
   const itemVariants = {
     hidden: { opacity: 0, y: 30 },
-    show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 100 } }
+    show: { opacity: 1, y: 0, transition: { type: "spring" as const, stiffness: 100 } }
   };
 
   return (
@@ -556,34 +556,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* NEWSLETTER */}
-      <section className={styles.newsletterSection}>
-        <div className={styles.newsletterContainer}>
-          <div className={styles.newsletterContent}>
-            <motion.h2 
-              className={styles.newsletterTitle}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-            >
-              SUBSCRIBE TO OUR<br/>DESIGN INSIGHTS
-            </motion.h2>
-            <motion.p 
-              className={styles.newsletterDesc}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-            >
-              Get the latest trends, tips, and exclusive offers delivered to your inbox.
-            </motion.p>
-            <form className={styles.newsletterForm} onSubmit={(e) => e.preventDefault()}>
-              <input type="email" placeholder="Your email address" className={styles.newsletterInput} required />
-              <button type="submit" className={styles.newsletterBtn}>JOIN NOW</button>
-            </form>
-          </div>
-        </div>
-      </section>
 
       {/* VIDEO MODAL */}
       {isVideoModalOpen && (

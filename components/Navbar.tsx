@@ -106,12 +106,12 @@ export const Navbar = () => {
             <button className={styles.iconBtn} aria-label="Search" suppressHydrationWarning>
               <Search size={18} /> Search
             </button>
+            <Link href="/account" className={styles.iconBtn} aria-label="Account">
+              <User size={20} /> Account
+            </Link>
             <button className={styles.iconBtn} aria-label="Cart" suppressHydrationWarning onClick={toggleCart}>
               <ShoppingCart size={22} />
               {itemCount > 0 && <span className={styles.cartBadge}>{itemCount}</span>}
-            </button>
-            <button className={styles.bookBtn}>
-              <Calendar size={16} /> Book Consultation
             </button>
           </div>
         </nav>

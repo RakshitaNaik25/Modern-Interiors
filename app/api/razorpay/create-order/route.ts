@@ -1,7 +1,6 @@
 import { NextResponse } from 'next/server';
 import { razorpay } from '@/lib/razorpay';
-import dbConnect from '@/lib/mongodb';
-import Order from '@/models/Order';
+import prisma from '@/lib/prisma';
 import { getServerSession } from 'next-auth';
 import { authOptions } from '@/lib/authOptions';
 
@@ -15,8 +14,6 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
     }
 
-    await dbConnect();
-
     // Create a new Razorpay Order
     const options = {
       amount: Math.round(amount * 100), // amount in the smallest currency unit (paise for INR)
@@ -27,23 +24,32 @@ export async function POST(req: Request) {
     const razorpayOrder = await razorpay.orders.create(options);
 
     // Save the pending order to our database
-    const newOrder = new Order({
-      userId: session?.user ? (session.user as any).id : undefined,
-      customerDetails,
-      items,
-      totalAmount: amount,
-      status: 'Pending',
-      paymentMethod: 'Razorpay',
-      razorpayOrderId: razorpayOrder.id,
+    const newOrder = await prisma.order.create({
+      data: {
+        customerName: customerDetails.name,
+        customerEmail: customerDetails.email,
+        customerPhone: customerDetails.phone,
+        customerAddress: customerDetails.address,
+        totalAmount: amount,
+        status: 'Pending Verification',
+        paymentMethod: 'Razorpay',
+        razorpayOrderId: razorpayOrder.id,
+        items: {
+          create: items.map((item: any) => ({
+            productId: item.id || 1,
+            name: item.name,
+            price: item.price,
+            quantity: item.quantity
+          }))
+        }
+      }
     });
-
-    await newOrder.save();
 
     return NextResponse.json({
       orderId: razorpayOrder.id,
       amount: razorpayOrder.amount,
       currency: razorpayOrder.currency,
-      dbOrderId: newOrder._id,
+      dbOrderId: newOrder.id,
     });
   } catch (error) {
     console.error("Razorpay order creation failed:", error);
