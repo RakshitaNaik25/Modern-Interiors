@@ -1,0 +1,21 @@
+Wall Flora PDF Asset Extraction Report
+======================================
+Input PDF: wall flora-1.pdf
+Pages processed: 19
+Total JPEG files created: 178
+
+Folder summary:
+- cover: 1 JPEG files
+- catalogue-overview: 1 JPEG files
+- wallpapers: 96 JPEG files
+- clean-room-mockups: 2 JPEG files
+- swatches: 59 JPEG files
+- full-pages: 19 JPEG files
+
+Notes:
+- Page 1 was exported as the cover/branding image.
+- Page 2 was exported as a catalogue overview because its thumbnails are too small for clean individual product crops.
+- Pages 3-17 were separated into room mockups, design strips, texture closeups, and swatch strips.
+- Pages 18-19 were extracted as clean room mockups plus individual ET swatches.
+- Individual swatch files are named by page and swatch number when the printed code is not reliably readable from the PDF crop.
+- A full-pages folder is included for reference and fallback use.

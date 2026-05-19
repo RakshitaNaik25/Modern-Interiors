@@ -1,0 +1,85 @@
+.pageHeader {
+  height: 50vh;
+  min-height: 400px;
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&q=80&w=2000');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.headerContainer {
+  text-align: center;
+  color: #fff;
+}
+
+.title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-top: 4rem;
+}
+
+.servicesList {
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+  margin-top: 5rem;
+}
+
+.serviceRow {
+  display: flex;
+  align-items: center;
+  gap: 6rem;
+}
+
+.serviceRow.reverse {
+  flex-direction: row-reverse;
+}
+
+.serviceImage {
+  flex: 1;
+}
+
+.serviceImage img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.serviceBody {
+  flex: 1;
+}
+
+.iconWrapper {
+  margin-bottom: 2rem;
+  color: var(--accent);
+}
+
+.serviceTitle {
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.divider {
+  width: 50px;
+  height: 2px;
+  background-color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.serviceDesc {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  opacity: 0.8;
+}
+
+@media (max-width: 900px) {
+  .serviceRow, .serviceRow.reverse {
+    flex-direction: column;
+    gap: 3rem;
+  }
+}

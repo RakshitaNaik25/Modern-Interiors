@@ -1,0 +1,104 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Category {
+  id          Int       @id @default(autoincrement())
+  name        String    @unique
+  slug        String    @unique
+  image       String?
+  description String?
+  products    Product[]
+  createdAt   DateTime  @default(now())
+
+  @@map("categories")
+}
+
+model Product {
+  id              Int            @id @default(autoincrement())
+  name            String
+  description     String
+  price           Int
+  rating          Int            @default(5)
+  longDescription String?
+  categoryId      Int
+  category        Category       @relation(fields: [categoryId], references: [id])
+  images          ProductImage[]
+  createdAt       DateTime       @default(now())
+  orderItems      OrderItem[]
+
+  @@map("products")
+}
+
+model ProductImage {
+  id         Int     @id @default(autoincrement())
+  productId  Int
+  product    Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  imageUrl   String
+  isPrimary  Boolean @default(false)
+
+  @@map("product_images")
+}
+
+model Order {
+  id                Int         @id @default(autoincrement())
+  customerName      String
+  customerEmail     String
+  customerPhone     String
+  customerAddress   String
+  items             OrderItem[]
+  totalAmount       Int
+  status            String      @default("Pending")
+  paymentMethod     String
+  razorpayOrderId   String?
+  razorpayPaymentId String?
+  createdAt         DateTime    @default(now())
+
+  @@map("orders")
+}
+
+model OrderItem {
+  id        Int     @id @default(autoincrement())
+  orderId   Int
+  order     Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId Int
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  name      String
+  price     Int
+  quantity  Int
+
+  @@map("order_items")
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String   @unique
+  password  String
+  role      String   @default("user")
+  phone     String?
+  street    String?
+  city      String?
+  state     String?
+  postalCode String?
+  country   String?
+  createdAt DateTime @default(now())
+
+  @@map("users")
+}
+model Inquiry {
+  id          Int      @id @default(autoincrement())
+  name        String
+  email       String
+  phone       String
+  message     String
+  productLink String?
+  status      String   @default("New")
+  createdAt   DateTime @default(now())
+
+  @@map("inquiries")
+}

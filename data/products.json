@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Velvet Armchair",
+    "category": "Living Room",
+    "price": 45000,
+    "rating": 5,
+    "description": "Luxurious velvet armchair with gold-finished legs.",
+    "longDescription": "Experience ultimate comfort and elegance with our Velvet Armchair. Crafted with premium velvet upholstery and supported by sturdy gold-finished legs, this chair is a perfect addition to any modern living room.",
+    "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "2",
+    "name": "Minimalist Coffee Table",
+    "category": "Living Room",
+    "price": 28000,
+    "rating": 4,
+    "description": "Sleek marble top coffee table with black matte frame.",
+    "longDescription": "A stunning centerpiece for your seating area. This coffee table features a genuine marble top resting on a minimalist black matte iron frame. Its clean lines and premium materials make it a timeless piece.",
+    "image": "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "3",
+    "name": "Ceramic Table Lamp",
+    "category": "Decor & Accessories",
+    "price": 8500,
+    "rating": 5,
+    "description": "Handcrafted ceramic lamp with ambient warm lighting.",
+    "longDescription": "Illuminate your space with this beautifully handcrafted ceramic table lamp. The textured base and linen drum shade provide a warm, diffused glow perfect for bedrooms or reading corners.",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "4",
+    "name": "Modern Dining Chair",
+    "category": "Kitchen",
+    "price": 18000,
+    "rating": 4,
+    "description": "Ergonomic dining chair with premium fabric.",
+    "longDescription": "Dine in comfort and style. Our Modern Dining Chair features a curved, ergonomic backrest and premium stain-resistant fabric, supported by solid oak wood legs.",
+    "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&q=80&w=800"
+  }
+]

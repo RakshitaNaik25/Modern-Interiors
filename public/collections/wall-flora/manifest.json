@@ -1,0 +1,842 @@
+[
+  {
+    "page": 10,
+    "file": "wallpapers/page-10/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      856.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "wallpapers/page-10/design-strip.jpg",
+    "rect": [
+      64.0,
+      908.0,
+      690.0,
+      1036.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "wallpapers/page-10/swatches.jpg",
+    "rect": [
+      0.0,
+      4980.0,
+      750.0,
+      5504.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "wallpapers/page-10/texture-closeup-01.jpg",
+    "rect": [
+      186.0,
+      1224.0,
+      690.0,
+      1888.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "wallpapers/page-10/texture-closeup-02.jpg",
+    "rect": [
+      22.0,
+      2068.0,
+      734.0,
+      3026.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "wallpapers/page-10/texture-closeup-03.jpg",
+    "rect": [
+      0.0,
+      3152.0,
+      476.0,
+      3882.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "wallpapers/page-10/texture-closeup-04.jpg",
+    "rect": [
+      186.0,
+      4052.0,
+      690.0,
+      4716.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "swatches/page-10-swatch-01.jpg",
+    "rect": [
+      0.0,
+      4980.0,
+      187.5,
+      5504.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "swatches/page-10-swatch-02.jpg",
+    "rect": [
+      187.5,
+      4980.0,
+      375.0,
+      5504.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "swatches/page-10-swatch-03.jpg",
+    "rect": [
+      375.0,
+      4980.0,
+      562.5,
+      5504.0
+    ]
+  },
+  {
+    "page": 10,
+    "file": "swatches/page-10-swatch-04.jpg",
+    "rect": [
+      562.5,
+      4980.0,
+      750.0,
+      5504.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "wallpapers/page-11/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      856.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "wallpapers/page-11/design-strip.jpg",
+    "rect": [
+      62.0,
+      908.0,
+      690.0,
+      1036.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "wallpapers/page-11/swatches.jpg",
+    "rect": [
+      0.0,
+      4980.0,
+      750.0,
+      5504.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "wallpapers/page-11/texture-closeup-01.jpg",
+    "rect": [
+      186.0,
+      1224.0,
+      690.0,
+      1888.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "wallpapers/page-11/texture-closeup-02.jpg",
+    "rect": [
+      22.0,
+      2068.0,
+      734.0,
+      3026.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "wallpapers/page-11/texture-closeup-03.jpg",
+    "rect": [
+      0.0,
+      3152.0,
+      476.0,
+      3882.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "wallpapers/page-11/texture-closeup-04.jpg",
+    "rect": [
+      186.0,
+      4052.0,
+      690.0,
+      4716.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "swatches/page-11-swatch-01.jpg",
+    "rect": [
+      0.0,
+      4980.0,
+      187.5,
+      5504.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "swatches/page-11-swatch-02.jpg",
+    "rect": [
+      187.5,
+      4980.0,
+      375.0,
+      5504.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "swatches/page-11-swatch-03.jpg",
+    "rect": [
+      375.0,
+      4980.0,
+      562.5,
+      5504.0
+    ]
+  },
+  {
+    "page": 11,
+    "file": "swatches/page-11-swatch-04.jpg",
+    "rect": [
+      562.5,
+      4980.0,
+      750.0,
+      5504.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "wallpapers/page-12/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      854.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "wallpapers/page-12/design-strip.jpg",
+    "rect": [
+      62.0,
+      906.0,
+      692.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "wallpapers/page-12/swatches.jpg",
+    "rect": [
+      0.0,
+      3838.0,
+      750.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "wallpapers/page-12/texture-closeup-01.jpg",
+    "rect": [
+      186.0,
+      1192.0,
+      688.0,
+      1856.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "wallpapers/page-12/texture-closeup-02.jpg",
+    "rect": [
+      0.0,
+      2010.0,
+      746.0,
+      2740.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "wallpapers/page-12/texture-closeup-03.jpg",
+    "rect": [
+      186.0,
+      2910.0,
+      688.0,
+      3574.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "swatches/page-12-swatch-01.jpg",
+    "rect": [
+      0.0,
+      3838.0,
+      187.5,
+      4362.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "swatches/page-12-swatch-02.jpg",
+    "rect": [
+      187.5,
+      3838.0,
+      375.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "swatches/page-12-swatch-03.jpg",
+    "rect": [
+      375.0,
+      3838.0,
+      562.5,
+      4362.0
+    ]
+  },
+  {
+    "page": 12,
+    "file": "swatches/page-12-swatch-04.jpg",
+    "rect": [
+      562.5,
+      3838.0,
+      750.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 13,
+    "file": "wallpapers/page-13/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      854.0
+    ]
+  },
+  {
+    "page": 13,
+    "file": "wallpapers/page-13/design-strip.jpg",
+    "rect": [
+      140.0,
+      906.0,
+      616.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 13,
+    "file": "wallpapers/page-13/swatches.jpg",
+    "rect": [
+      0.0,
+      2994.0,
+      750.0,
+      3518.0
+    ]
+  },
+  {
+    "page": 13,
+    "file": "wallpapers/page-13/texture-closeup-01.jpg",
+    "rect": [
+      186.0,
+      1192.0,
+      690.0,
+      1856.0
+    ]
+  },
+  {
+    "page": 13,
+    "file": "wallpapers/page-13/texture-closeup-02.jpg",
+    "rect": [
+      0.0,
+      2010.0,
+      476.0,
+      2498.0
+    ]
+  },
+  {
+    "page": 13,
+    "file": "wallpapers/page-13/texture-closeup-03.jpg",
+    "rect": [
+      0.0,
+      2284.0,
+      476.0,
+      2740.0
+    ]
+  },
+  {
+    "page": 13,
+    "file": "swatches/page-13-swatch-01.jpg",
+    "rect": [
+      0.0,
+      2994.0,
+      250.0,
+      3518.0
+    ]
+  },
+  {
+    "page": 13,
+    "file": "swatches/page-13-swatch-02.jpg",
+    "rect": [
+      250.0,
+      2994.0,
+      500.0,
+      3518.0
+    ]
+  },
+  {
+    "page": 13,
+    "file": "swatches/page-13-swatch-03.jpg",
+    "rect": [
+      500.0,
+      2994.0,
+      750.0,
+      3518.0
+    ]
+  },
+  {
+    "page": 14,
+    "file": "wallpapers/page-14/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      854.0
+    ]
+  },
+  {
+    "page": 14,
+    "file": "wallpapers/page-14/design-strip.jpg",
+    "rect": [
+      140.0,
+      906.0,
+      616.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 14,
+    "file": "wallpapers/page-14/swatches.jpg",
+    "rect": [
+      0.0,
+      3838.0,
+      750.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 14,
+    "file": "wallpapers/page-14/texture-closeup-01.jpg",
+    "rect": [
+      186.0,
+      1192.0,
+      690.0,
+      1856.0
+    ]
+  },
+  {
+    "page": 14,
+    "file": "wallpapers/page-14/texture-closeup-02.jpg",
+    "rect": [
+      0.0,
+      2010.0,
+      476.0,
+      2740.0
+    ]
+  },
+  {
+    "page": 14,
+    "file": "wallpapers/page-14/texture-closeup-03.jpg",
+    "rect": [
+      186.0,
+      2910.0,
+      690.0,
+      3574.0
+    ]
+  },
+  {
+    "page": 14,
+    "file": "swatches/page-14-swatch-01.jpg",
+    "rect": [
+      0.0,
+      3838.0,
+      250.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 14,
+    "file": "swatches/page-14-swatch-02.jpg",
+    "rect": [
+      250.0,
+      3838.0,
+      500.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 14,
+    "file": "swatches/page-14-swatch-03.jpg",
+    "rect": [
+      500.0,
+      3838.0,
+      750.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 15,
+    "file": "wallpapers/page-15/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      856.0
+    ]
+  },
+  {
+    "page": 15,
+    "file": "wallpapers/page-15/design-strip.jpg",
+    "rect": [
+      140.0,
+      908.0,
+      614.0,
+      1036.0
+    ]
+  },
+  {
+    "page": 15,
+    "file": "wallpapers/page-15/swatches.jpg",
+    "rect": [
+      0.0,
+      2166.0,
+      750.0,
+      2690.0
+    ]
+  },
+  {
+    "page": 15,
+    "file": "wallpapers/page-15/texture-closeup-01.jpg",
+    "rect": [
+      186.0,
+      1224.0,
+      690.0,
+      1888.0
+    ]
+  },
+  {
+    "page": 15,
+    "file": "swatches/page-15-swatch-01.jpg",
+    "rect": [
+      0.0,
+      2166.0,
+      250.0,
+      2690.0
+    ]
+  },
+  {
+    "page": 15,
+    "file": "swatches/page-15-swatch-02.jpg",
+    "rect": [
+      250.0,
+      2166.0,
+      500.0,
+      2690.0
+    ]
+  },
+  {
+    "page": 15,
+    "file": "swatches/page-15-swatch-03.jpg",
+    "rect": [
+      500.0,
+      2166.0,
+      750.0,
+      2690.0
+    ]
+  },
+  {
+    "page": 16,
+    "file": "wallpapers/page-16/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      854.0
+    ]
+  },
+  {
+    "page": 16,
+    "file": "wallpapers/page-16/design-strip.jpg",
+    "rect": [
+      140.0,
+      906.0,
+      616.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 16,
+    "file": "wallpapers/page-16/swatches.jpg",
+    "rect": [
+      0.0,
+      2134.0,
+      750.0,
+      2658.0
+    ]
+  },
+  {
+    "page": 16,
+    "file": "wallpapers/page-16/texture-closeup-01.jpg",
+    "rect": [
+      186.0,
+      1192.0,
+      690.0,
+      1856.0
+    ]
+  },
+  {
+    "page": 16,
+    "file": "swatches/page-16-swatch-01.jpg",
+    "rect": [
+      0.0,
+      2134.0,
+      250.0,
+      2658.0
+    ]
+  },
+  {
+    "page": 16,
+    "file": "swatches/page-16-swatch-02.jpg",
+    "rect": [
+      250.0,
+      2134.0,
+      500.0,
+      2658.0
+    ]
+  },
+  {
+    "page": 16,
+    "file": "swatches/page-16-swatch-03.jpg",
+    "rect": [
+      500.0,
+      2134.0,
+      750.0,
+      2658.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "wallpapers/page-17/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      854.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "wallpapers/page-17/design-strip.jpg",
+    "rect": [
+      64.0,
+      906.0,
+      690.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "wallpapers/page-17/swatches.jpg",
+    "rect": [
+      0.0,
+      3838.0,
+      750.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "wallpapers/page-17/texture-closeup-01.jpg",
+    "rect": [
+      186.0,
+      1192.0,
+      690.0,
+      1856.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "wallpapers/page-17/texture-closeup-02.jpg",
+    "rect": [
+      0.0,
+      2010.0,
+      476.0,
+      2740.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "wallpapers/page-17/texture-closeup-03.jpg",
+    "rect": [
+      186.0,
+      2910.0,
+      690.0,
+      3574.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "swatches/page-17-swatch-01.jpg",
+    "rect": [
+      0.0,
+      3838.0,
+      187.5,
+      4362.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "swatches/page-17-swatch-02.jpg",
+    "rect": [
+      187.5,
+      3838.0,
+      375.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "swatches/page-17-swatch-03.jpg",
+    "rect": [
+      375.0,
+      3838.0,
+      562.5,
+      4362.0
+    ]
+  },
+  {
+    "page": 17,
+    "file": "swatches/page-17-swatch-04.jpg",
+    "rect": [
+      562.5,
+      3838.0,
+      750.0,
+      4362.0
+    ]
+  },
+  {
+    "page": 18,
+    "file": "clean-room-mockups/wall-flora-green-leaf.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      856.0
+    ]
+  },
+  {
+    "page": 18,
+    "file": "wallpapers/page-18/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      646.0,
+      856.0
+    ]
+  },
+  {
+    "page": 18,
+    "file": "wallpapers/page-18/swatches.jpg",
+    "rect": [
+      216.0,
+      908.0,
+      540.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 18,
+    "file": "swatches/ET-3940.jpg",
+    "rect": [
+      216.0,
+      908.0,
+      378.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 18,
+    "file": "swatches/ET-3950.jpg",
+    "rect": [
+      378.0,
+      908.0,
+      540.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 19,
+    "file": "clean-room-mockups/wall-flora-gold-leaf.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      644.0,
+      856.0
+    ]
+  },
+  {
+    "page": 19,
+    "file": "wallpapers/page-19/room-mockup.jpg",
+    "rect": [
+      110.0,
+      74.0,
+      644.0,
+      856.0
+    ]
+  },
+  {
+    "page": 19,
+    "file": "wallpapers/page-19/swatches.jpg",
+    "rect": [
+      216.0,
+      908.0,
+      540.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 19,
+    "file": "swatches/ET-3960.jpg",
+    "rect": [
+      216.0,
+      908.0,
+      378.0,
+      1022.0
+    ]
+  },
+  {
+    "page": 19,
+    "file": "swatches/ET-3970.jpg",
+    "rect": [
+      378.0,
+      908.0,
+      540.0,
+      1022.0
+    ]
+  }
+]

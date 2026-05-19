@@ -1,0 +1,177 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.title {
+  font-family: var(--font-primary);
+  font-size: 2.8rem;
+  color: #4B4B4B;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  text-decoration: none;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 320px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Text Content */
+.content {
+  padding: 2rem;
+  position: relative;
+  z-index: 2;
+  flex: 1;
+}
+
+.subtitle {
+  font-family: var(--font-secondary);
+  font-size: 0.9rem;
+  color: #6B6B6B;
+  margin-bottom: 0.2rem;
+}
+
+.catName {
+  font-family: var(--font-primary);
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #888888;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.shopBtn {
+  background: #4A4A4A;
+  color: #ffffff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover .shopBtn {
+  opacity: 1;
+}
+
+.shopBtnRed {
+  background: #C44E4E;
+}
+
+/* Image Wrapper */
+.imageWrapper {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 70%;
+  height: 70%;
+  z-index: 1;
+}
+
+.wideCard .imageWrapper {
+  width: 50%;
+  height: 90%;
+  right: 5%;
+  bottom: 5%;
+}
+
+.image {
+  object-fit: contain; /* Best for transparent PNGs, falls back gracefully */
+  object-position: bottom right;
+}
+
+/* Pattern: 6n+1, 6n+2, etc. */
+/* Card 1: Wide Gray */
+.card:nth-child(6n + 1) {
+  grid-column: span 2;
+  background-color: #EEEEEE;
+}
+.card:nth-child(6n + 1) .catName { color: #888888; }
+.card:nth-child(6n + 1) .subtitle { color: #555555; }
+
+/* Card 2: Square Blue */
+.card:nth-child(6n + 2) {
+  background-color: #D4EEFA;
+}
+.card:nth-child(6n + 2) .catName { color: #879AA5; }
+.card:nth-child(6n + 2) .subtitle { color: #4F809A; }
+
+/* Card 3: Square Yellow */
+.card:nth-child(6n + 3) {
+  background-color: #FCF4C7;
+}
+.card:nth-child(6n + 3) .catName { color: #A49F86; }
+.card:nth-child(6n + 3) .subtitle { color: #B3A13B; }
+
+/* Card 4: Square Beige */
+.card:nth-child(6n + 4) {
+  background-color: #F3EBE6;
+}
+.card:nth-child(6n + 4) .catName { color: #9A9592; }
+.card:nth-child(6n + 4) .subtitle { color: #B28362; }
+
+/* Card 5: Square Green */
+.card:nth-child(6n + 5) {
+  background-color: #E2F2E5;
+}
+.card:nth-child(6n + 5) .catName { color: #8C998E; }
+.card:nth-child(6n + 5) .subtitle { color: #59A765; }
+
+/* Card 6: Wide Pink */
+.card:nth-child(6n + 0) {
+  grid-column: span 2;
+  background-color: #FAEOE2; /* Soft pink */
+}
+.card:nth-child(6n + 0) .catName { color: #9A8386; }
+.card:nth-child(6n + 0) .subtitle { color: #B44654; }
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card:nth-child(6n + 1), .card:nth-child(6n + 0) {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    grid-column: 1 !important;
+    min-height: 380px;
+  }
+  .wideCard .imageWrapper {
+    width: 80%;
+    right: 10%;
+  }
+}

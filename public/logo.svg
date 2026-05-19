@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" fill="none">
+  <!-- Geometric MI Monogram -->
+  <g transform="translate(10, 8)">
+    <!-- Left pillar of M -->
+    <polygon points="0,90 0,10 12,10 12,90" fill="#141417"/>
+    <!-- M left diagonal -->
+    <polygon points="12,10 38,50 38,38 12,0" fill="#141417"/>
+    <!-- M right diagonal -->
+    <polygon points="64,10 38,50 38,38 64,0" fill="#C9A84C"/>
+    <!-- Right pillar of M -->
+    <polygon points="64,90 64,10 76,10 76,90" fill="#C9A84C"/>
+    <!-- I bar -->
+    <rect x="84" y="10" width="12" height="80" fill="#141417"/>
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="96" height="3" fill="#C9A84C"/>
+    <!-- Bottom accent bar -->
+    <rect x="0" y="93" width="96" height="3" fill="#C9A84C"/>
+  </g>
+  <!-- Brand Text -->
+  <text x="128" y="52" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="6" fill="#141417">MODERN</text>
+  <text x="128" y="80" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="300" letter-spacing="8" fill="#C9A84C">INTERIORS</text>
+</svg>

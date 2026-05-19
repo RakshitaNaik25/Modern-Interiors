@@ -1,0 +1,171 @@
+.main {
+  padding-top: 120px;
+  min-height: 100vh;
+  background: #fcfaf7;
+  padding-bottom: 5rem;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.categoryBadge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #C8A97E;
+}
+
+.name {
+  font-family: var(--font-primary);
+  font-size: 3rem;
+  line-height: 1.1;
+  color: #1C2B2D;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+}
+
+.reviewCount {
+  font-size: 0.85rem;
+  color: #718096;
+  font-weight: 500;
+}
+
+.priceRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1C2B2D;
+}
+
+.taxInfo {
+  font-size: 0.8rem;
+  color: #718096;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #4A5568;
+  max-width: 500px;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.buyBtn {
+  flex: 1;
+  background: #1C2B2D;
+  color: #fff;
+  border: none;
+  padding: 1.2rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.cartBtn {
+  flex: 1;
+  background: transparent;
+  color: #1C2B2D;
+  border: 1.5px solid #1C2B2D;
+  padding: 1.2rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cartBtn:hover {
+  background: #1C2B2D;
+  color: #fff;
+}
+
+.trustBadges {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 1rem;
+}
+
+.badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  color: #4A5568;
+}
+
+.badge span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.details {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.details h3 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+  color: #1C2B2D;
+}
+
+.details p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #718096;
+}
+
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .name { font-size: 2.2rem; }
+}

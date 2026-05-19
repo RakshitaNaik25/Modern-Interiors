@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap');
+
+:root {
+  /* Premium Rich Palette */
+  --color-primary: #1C2B2D;        /* Deep Teal-Black for text */
+  --color-secondary: #fbfaf8;      /* Clean soft off-white background */
+  --color-accent: #5C8B6E;         /* Forest Green */
+  --color-accent-light: #D4E6D5;   /* Mint wash */
+  --color-accent-dark: #3D6B52;    /* Deep Forest Green */
+  --color-gold: #C8A97E;           /* Warm Gold accent */
+  --color-warm: #F0E6D3;           /* Warm Peach-Beige */
+  --color-dark-section: #1C2B2D;   /* Dark teal for alt sections */
+  --color-white: #ffffff;
+  --color-cream: #F7F3EE;
+  --color-gray-100: #EFEBE4;
+  --color-gray-200: #DDD8D0;
+  --color-gray-400: #7A7268;
+  --color-gray-500: #9A9288;
+  
+  --border: rgba(28, 43, 45, 0.1);
+  --border-green: rgba(92, 139, 110, 0.25);
+  
+  --shadow-sm: 0 2px 12px rgba(28, 43, 45, 0.04);
+  --shadow-md: 0 8px 24px rgba(28, 43, 45, 0.08);
+  --shadow-lg: 0 16px 48px rgba(28, 43, 45, 0.12);
+  --shadow-colored: 0 8px 32px rgba(92, 139, 110, 0.15);
+  --shadow-glass: 0 10px 30px rgba(0, 0, 0, 0.03);
+  --shadow-glass-hover: 0 20px 40px rgba(0, 0, 0, 0.06);
+
+  --font-heading: 'DM Serif Display', serif;     /* Elegant serif for big headings */
+  --font-subheading: 'Cormorant Garamond', serif; /* Refined italic subheadings */
+  --font-primary: 'DM Serif Display', serif;
+  --font-secondary: 'DM Sans', sans-serif;        /* Clean body font */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+  font-family: var(--font-secondary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  color: var(--color-primary);
+  line-height: 1.1;
+}
+
+h4, h5, h6 {
+  font-family: var(--font-secondary);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-200);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
